@@ -1,0 +1,5 @@
+pyspark==3.4.1
+seaborn==0.13.2
+matplotlib==3.10.0
+pandas==2.2.2
+findspark==2.0.1

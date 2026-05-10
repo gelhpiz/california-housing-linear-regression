@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# PySpark / Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Data files (opcional, si NO quieres subir el CSV grande)
+data/*.csv
+
+# Conda environment (la carpeta .conda)
+.conda/
